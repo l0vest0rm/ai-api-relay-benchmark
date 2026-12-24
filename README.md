@@ -14,17 +14,23 @@
 > 数据源优先拉取 `https://ping4u.cc/api/public/seo-summary.json`（兼容回退 `https://ping4u.cc/api/public/v1/ai-pricing`），由 GitHub Actions 每日自动刷新。
 
 <!-- AUTO-RELAY:START -->
-> 快照时间：`2026-12-24T03:42:25Z` ｜ 监测活跃中转站：**43 家** ｜ [打开完整实时测速榜 →](https://ping4u.cc/api-transit)
+> 快照时间：`2026-12-24T07:41:10Z` ｜ 监测活跃中转站：**43 家** ｜ 支持企业开票：**28 家** ｜ [打开完整实时测速榜 →](https://ping4u.cc/api-transit)
 
 | 开发工具 / 场景 | 筛选侧重点 | 实时排行榜入口 |
 | :--- | :--- | :--- |
 | **Claude Code** | 高 Prompt Caching 命中 + 原生 Messages 协议 | [查看 Claude Code 实测榜 →](https://ping4u.cc/api-transit/claude-code) |
 | **Codex CLI** | OpenAI 兼容分组倍率与长流式稳定性 | [查看 Codex CLI 实测榜 →](https://ping4u.cc/api-transit/codex) |
 | **Cursor** | 低延迟折算价与 HTTP/1.1 兼容建议 | [查看 Cursor 实测榜 →](https://ping4u.cc/api-transit/cursor) |
-| **OpenCode** | 多模型家族透明计费对比 | [查看 OpenCode 实测榜 →](https://ping4u.cc/api-transit/opencode) |
-| **OpenClaw** | 高频 Agent 并发与缓存命中率优先 | [查看 OpenClaw 实测榜 →](https://ping4u.cc/api-transit/openclaw) |
 | **Gemini CLI** | Gemini 家族倍率与防反代风控边界 | [查看 Gemini CLI 实测榜 →](https://ping4u.cc/api-transit/gemini-cli) |
+| **DeepSeek** | DeepSeek 系列高并发倍率与推理延迟对比 | [查看 DeepSeek 实测榜 →](https://ping4u.cc/api-transit/deepseek) |
+| **Grok** | xAI / Grok 模型分组倍率与稳定性对比 | [查看 Grok 实测榜 →](https://ping4u.cc/api-transit/grok) |
 | **企业开票** | 明确公示运营主体、支持合规开票站点 | [查看 企业开票 实测榜 →](https://ping4u.cc/api-transit/enterprise-invoice) |
+| **OpenClaw** | 高频 Agent 并发与缓存命中率优先 | [查看 OpenClaw 实测榜 →](https://ping4u.cc/api-transit/openclaw) |
+| **OpenCode** | 多模型家族透明计费对比 | [查看 OpenCode 实测榜 →](https://ping4u.cc/api-transit/opencode) |
+| **Cline / Roo Code** | 原生 Anthropic 协议与大上下文缓存透传 | [查看 Cline / Roo Code 实测榜 →](https://ping4u.cc/api-transit/cline-roo-code) |
+| **Cherry Studio** | 多模型聚合客户端兼容与端口规范 | [查看 Cherry Studio 实测榜 →](https://ping4u.cc/api-transit/cherry-studio) |
+| **Aider** | 长连接稳定性与 `--cache-prompts` 省钱对比 | [查看 Aider 实测榜 →](https://ping4u.cc/api-transit/aider) |
+| **Dify / n8n** | 高并发工作流稳定性与企业开票支持 | [查看 Dify / n8n 实测榜 →](https://ping4u.cc/api-transit/dify-n8n) |
 <!-- AUTO-RELAY:END -->
 
 ---

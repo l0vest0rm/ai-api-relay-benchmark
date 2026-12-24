@@ -1,16 +1,22 @@
 {
-  "source_kind": "v1-ai-pricing",
-  "generated_at": "2026-12-24T03:42:25Z",
+  "source_kind": "seo-summary",
+  "generated_at": "2026-12-24T07:41:10Z",
   "station_count": 43,
-  "invoice_station_count": null,
+  "invoice_station_count": 28,
   "scenes": [
     "claude-code",
     "codex",
     "cursor",
-    "opencode",
-    "openclaw",
     "gemini-cli",
-    "enterprise-invoice"
+    "deepseek",
+    "grok",
+    "enterprise-invoice",
+    "openclaw",
+    "opencode",
+    "cline-roo-code",
+    "cherry-studio",
+    "aider",
+    "dify-n8n"
   ],
   "url": "https://ping4u.cc/api-transit"
 }

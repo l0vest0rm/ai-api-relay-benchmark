@@ -20,10 +20,16 @@ const SCENE_META = {
   'claude-code': { label: 'Claude Code', desc: '高 Prompt Caching 命中 + 原生 Messages 协议' },
   codex: { label: 'Codex CLI', desc: 'OpenAI 兼容分组倍率与长流式稳定性' },
   cursor: { label: 'Cursor', desc: '低延迟折算价与 HTTP/1.1 兼容建议' },
-  opencode: { label: 'OpenCode', desc: '多模型家族透明计费对比' },
-  openclaw: { label: 'OpenClaw', desc: '高频 Agent 并发与缓存命中率优先' },
   'gemini-cli': { label: 'Gemini CLI', desc: 'Gemini 家族倍率与防反代风控边界' },
+  deepseek: { label: 'DeepSeek', desc: 'DeepSeek 系列高并发倍率与推理延迟对比' },
+  grok: { label: 'Grok', desc: 'xAI / Grok 模型分组倍率与稳定性对比' },
   'enterprise-invoice': { label: '企业开票', desc: '明确公示运营主体、支持合规开票站点' },
+  openclaw: { label: 'OpenClaw', desc: '高频 Agent 并发与缓存命中率优先' },
+  opencode: { label: 'OpenCode', desc: '多模型家族透明计费对比' },
+  'cline-roo-code': { label: 'Cline / Roo Code', desc: '原生 Anthropic 协议与大上下文缓存透传' },
+  'cherry-studio': { label: 'Cherry Studio', desc: '多模型聚合客户端兼容与端口规范' },
+  aider: { label: 'Aider', desc: '长连接稳定性与 `--cache-prompts` 省钱对比' },
+  'dify-n8n': { label: 'Dify / n8n', desc: '高并发工作流稳定性与企业开票支持' },
 };
 
 const DEFAULT_SCENES = Object.keys(SCENE_META);
