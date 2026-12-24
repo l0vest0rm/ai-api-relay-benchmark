@@ -5,8 +5,8 @@
 ```bash
 cd /Users/mavin/Documents/ChatGPT/R2D/ai-api-relay-benchmark
 
-# 1. 创建公开仓库并推送 main 分支（将 <OWNER> 替换为目标账号或组织名）
-gh repo create <OWNER>/ai-api-relay-benchmark \
+# 1. 创建公开仓库并推送 main 分支（将 l0vest0rm 替换为目标账号或组织名）
+gh repo create l0vest0rm/ai-api-relay-benchmark \
   --public \
   --source=. \
   --remote=origin \
@@ -14,7 +14,7 @@ gh repo create <OWNER>/ai-api-relay-benchmark \
   --description "AI API 中转站倍率、Prompt Caching 命中率验真脚本与 10 大客户端（Claude Code / Codex / Cursor / OpenCode / Cline）接入配置手册"
 
 # 2. 设置 Homepage 与高意图搜索 Topics
-gh repo edit <OWNER>/ai-api-relay-benchmark \
+gh repo edit l0vest0rm/ai-api-relay-benchmark \
   --homepage "https://ping4u.cc/api-transit" \
   --add-topic claude-code \
   --add-topic codex \
@@ -26,5 +26,5 @@ gh repo edit <OWNER>/ai-api-relay-benchmark \
   --add-topic ping4u
 
 # 3. 手动触发一次每日快照工作流验证
-gh workflow run refresh.yml --repo <OWNER>/ai-api-relay-benchmark
+gh workflow run refresh.yml --repo l0vest0rm/ai-api-relay-benchmark
 ```
