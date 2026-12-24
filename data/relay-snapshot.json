@@ -1,0 +1,16 @@
+{
+  "source_kind": "v1-ai-pricing",
+  "generated_at": "2026-12-24T03:42:25Z",
+  "station_count": 43,
+  "invoice_station_count": null,
+  "scenes": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "opencode",
+    "openclaw",
+    "gemini-cli",
+    "enterprise-invoice"
+  ],
+  "url": "https://ping4u.cc/api-transit"
+}
