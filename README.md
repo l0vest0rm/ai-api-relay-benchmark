@@ -14,7 +14,7 @@
 > 数据源优先拉取 `https://ping4u.cc/api/public/seo-summary.json`（兼容回退 `https://ping4u.cc/api/public/v1/ai-pricing`），由 GitHub Actions 每日自动刷新。
 
 <!-- AUTO-RELAY:START -->
-> 快照时间：`2026-12-24T07:41:10Z` ｜ 监测活跃中转站：**43 家** ｜ 支持企业开票：**28 家** ｜ [打开完整实时测速榜 →](https://ping4u.cc/api-transit)
+> 快照时间：`2026-12-25T09:02:06Z` ｜ 监测活跃中转站：**43 家** ｜ 支持企业开票：**28 家** ｜ [打开完整实时测速榜 →](https://ping4u.cc/api-transit)
 
 | 开发工具 / 场景 | 筛选侧重点 | 实时排行榜入口 |
 | :--- | :--- | :--- |
