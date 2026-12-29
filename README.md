@@ -5,7 +5,7 @@
 > - 提供零依赖本地 **`scripts/check-relay.sh`** 四维验真脚本（查响应 `model`、测 Prompt Caching `cache_read_input_tokens`、排 401/402/403/529）；
 > - 收录 **10 大主流开发工具** 标准接入配置模板（Claude Code / Codex CLI / Cursor / OpenCode / OpenClaw / Cline & Roo Code / Cherry Studio / Aider / Dify & n8n / Gemini CLI）。
 >
-> 实时多站点分组倍率、Prompt Caching 命中率、企业开票资质与本机浏览器直连测速请访问 **[Ping4U API 中转站实时榜](https://ping4u.cc/api-transit)**。
+> 实时多站点分组倍率、Prompt Caching 命中率、企业开票资质与本机浏览器直连测速请访问 **[Ping4U API 中转站实时榜](https://ping4u.cc/api-transit?utm_source=github&utm_medium=ai-api-relay-benchmark&utm_campaign=readme)**、**[订阅 vs API 回本计算器](https://ping4u.cc/calculator/subscription-vs-api?utm_source=github&utm_medium=ai-api-relay-benchmark&utm_campaign=readme)** 与 **[Ping4U AI Labs](https://ping4u.cc/lab?utm_source=github&utm_medium=ai-api-relay-benchmark&utm_campaign=readme)**。
 
 ---
 
