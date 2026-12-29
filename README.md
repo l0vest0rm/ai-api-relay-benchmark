@@ -113,7 +113,7 @@ RELAY_MODEL="claude-sonnet-4-5" \
 - `529 Overloaded` → [Anthropic 官方过载定性与备用路由](https://ping4u.cc/article/error-claude-529-overloaded)
 - 更多 55+ 报错粘贴原文秒查 → **[Ping4U AI 报错码速查大全](https://ping4u.cc/errors)**
 
-> **多模型本地路由与手机远控**：如果你同时维护 Claude Code、Codex、OpenCode 与多组 API 中转，可配合免费的跨端原生工作空间 **[Ping4U（R2D Code 客户端）](https://ping4u.cc/ping4u/)** 统一管理会话、Routing 路由与手机端安全远控。
+> **更多官方开源工具与多模型本地工作空间**：浏览 **[Ping4U AI Labs](https://ping4u.cc/lab)**（汇总 PingTodo、mcpd、浏览器直连 API Key 验真、58+ 报错速查、本机 IP 体检及开源规则套件）；如果你同时维护 Claude Code、Codex、OpenCode 与多组 API 中转，也可配合免费的跨端原生工作空间 **[Ping4U（R2D Code 客户端）](https://ping4u.cc/ping4u/)** 统一管理会话、Routing 路由与手机端安全远控。
 
 ---
 
